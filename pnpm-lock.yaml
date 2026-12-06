@@ -221,8 +221,8 @@ importers:
         specifier: 11.3.0
         version: 11.3.0(supports-color@7.2.0)
       mongoose:
-        specifier: 8.24.7
-        version: 8.24.7(supports-color@7.2.0)
+        specifier: 8.24.10
+        version: 8.24.10(supports-color@7.2.0)
       prettier:
         specifier: 3.10.1
         version: 3.10.1
@@ -2243,8 +2243,8 @@ packages:
       socks:
         optional: true
 
-  mongoose@8.24.7:
-    resolution: {integrity: sha512-+hrEOLpLGPgOt7S/UrcBAKZ4gvB6+5qf16jspWH5xQ8WtQu9lRTzcqy04ZNQrlIox4Pl6Nh2RzlNDPSOFw9rng==}
+  mongoose@8.24.10:
+    resolution: {integrity: sha512-mvIBeudAZjSXteYMl66KA/2SJoTPAYqkkFLiZK5mzrquNDbDwmtvnK9azSRXKz0TWcCcc5ATG6WiOU0qsp2xNw==}
     engines: {node: '>=16.20.1'}
 
   mpath@0.9.0:
@@ -5019,7 +5019,7 @@ snapshots:
       bson: 7.3.3
       mongodb-connection-string-url: 7.0.2
 
-  mongoose@8.24.7(supports-color@7.2.0):
+  mongoose@8.24.10(supports-color@7.2.0):
     dependencies:
       bson: 6.10.4
       kareem: 2.6.3
