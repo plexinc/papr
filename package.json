@@ -50,8 +50,8 @@
     "watch:types": "tsc --watch"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
     "@typescript/native": "npm:typescript@7.0.2",
     "@types/node": "24.19.2",
